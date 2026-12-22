@@ -1,0 +1,17 @@
+.venv/
+wheels/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+data/
+models/
+*.onnx
+*.pt
+*.pth
+*.log
